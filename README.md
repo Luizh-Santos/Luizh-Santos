@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou Luiz Henrique 👋</h1>
 
-<!--
-**Luizh-Santos/Luizh-Santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Desenvolvedor focado em Backend, apaixonado por tecnologia e resolução de problemas.
+</p>
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,react,mysql" />
+
+</div>
+
+## 💼 Perfil Profissional
+
+- 🔹 Desenvolvimento de aplicações Web e Mobile
+- 🔹 Criação e integração de APIs
+- 🔹 Modelagem e gerenciamento de bancos de dados MySQL
+- 🔹 Desenvolvimento com JavaScript
+- 🔹 React Native para aplicações mobile
+
+## 🎯 Objetivos
+
+Atualmente busco aprofundar meus conhecimentos em:
+
+- Backend Development
+- APIs REST
+- Node.js
+- Banco de Dados
+- Arquitetura de Software
+
+## 📈 Estatísticas
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Luizh-Santos&show_icons=true&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luizh-Santos&layout=compact&theme=tokyonight"/>
+</p>
+
+## 📫 Contato
+
+📧 andradesantos132019@gmail.com
+
+📍 Quintana - SP
+
+---
+⭐ "Transformando ideias em soluções através do código."
